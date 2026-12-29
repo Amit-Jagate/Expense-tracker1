@@ -1,0 +1,1001 @@
+transaction_id,date,amount,category,description,payment_method
+SYN00001,2024-01-01,8000.0,rent,monthly rent,cash
+SYN00002,2024-01-05,92.07,travelling,cab,card
+SYN00003,2024-01-06,140.99,travelling,bus ticket,upi
+SYN00004,2024-01-06,651.86,groceries,milk and eggs,upi
+SYN00005,2024-01-06,1069.2,groceries,supermarket,upi
+SYN00006,2024-01-06,185.68,food,dinner out,upi
+SYN00007,2024-01-08,1156.79,shopping,accessories,upi
+SYN00008,2024-01-08,602.02,groceries,vegetables,cash
+SYN00009,2024-01-09,627.69,entertainment,movie,card
+SYN00010,2024-01-09,190.66,food,dosa,upi
+SYN00011,2024-01-11,88.05,food,lunch,upi
+SYN00012,2024-01-14,213.09,entertainment,games,card
+SYN00013,2024-01-14,73.07,travelling,metro,cash
+SYN00014,2024-01-16,2563.63,health,medicine,cash
+SYN00015,2024-01-16,70.55,travelling,cab,upi
+SYN00016,2024-01-18,170.94,travelling,fuel,cash
+SYN00017,2024-01-20,446.98,education,online course,upi
+SYN00018,2024-01-20,155.94,food,dinner out,upi
+SYN00019,2024-01-22,443.87,food,coffee,cash
+SYN00020,2024-01-24,234.95,food,dosa,upi
+SYN00021,2024-01-24,137.42,food,dosa,upi
+SYN00022,2024-01-25,100.56,food,lunch,upi
+SYN00023,2024-01-25,42.79,travelling,cab,upi
+SYN00024,2024-01-25,145.55,food,dinner out,upi
+SYN00025,2024-01-27,163.6,travelling,bus ticket,card
+SYN00026,2024-01-28,893.42,groceries,milk and eggs,upi
+SYN00027,2024-01-28,742.75,groceries,milk and eggs,upi
+SYN00028,2024-02-01,8000.0,rent,monthly rent,cash
+SYN00029,2024-02-01,566.11,groceries,vegetables,upi
+SYN00030,2024-02-03,435.73,groceries,milk and eggs,cash
+SYN00031,2024-02-04,913.91,bills,electricity,upi
+SYN00032,2024-02-05,203.12,food,dosa,card
+SYN00033,2024-02-07,707.37,groceries,supermarket,upi
+SYN00034,2024-02-08,140.3,food,lunch,cash
+SYN00035,2024-02-09,1783.48,education,online course,upi
+SYN00036,2024-02-10,609.96,shopping,accessories,cash
+SYN00037,2024-02-10,436.77,bills,internet,upi
+SYN00038,2024-02-13,445.91,groceries,milk and eggs,card
+SYN00039,2024-02-15,288.16,health,clinic visit,upi
+SYN00040,2024-02-16,871.24,shopping,home items,upi
+SYN00041,2024-02-17,2217.22,shopping,accessories,upi
+SYN00042,2024-02-17,178.01,food,coffee,upi
+SYN00043,2024-02-17,292.43,groceries,milk and eggs,upi
+SYN00044,2024-02-18,1131.47,bills,internet,card
+SYN00045,2024-02-18,828.06,groceries,milk and eggs,upi
+SYN00046,2024-02-19,1406.05,shopping,home items,upi
+SYN00047,2024-02-23,1628.91,shopping,home items,upi
+SYN00048,2024-02-24,975.35,travelling,metro,upi
+SYN00049,2024-02-26,238.8,travelling,bus ticket,upi
+SYN00050,2024-02-26,96.41,travelling,fuel,card
+SYN00051,2024-02-27,2047.08,groceries,milk and eggs,upi
+SYN00052,2024-02-28,571.45,groceries,supermarket,cash
+SYN00053,2024-02-29,293.95,food,dosa,upi
+SYN00054,2024-03-01,8000.0,rent,monthly rent,upi
+SYN00055,2024-03-01,1255.88,entertainment,games,cash
+SYN00056,2024-03-03,609.76,groceries,vegetables,upi
+SYN00057,2024-03-04,424.62,shopping,home items,upi
+SYN00058,2024-03-07,1566.72,bills,electricity,net banking
+SYN00059,2024-03-10,295.08,food,dosa,cash
+SYN00060,2024-03-11,704.02,groceries,supermarket,card
+SYN00061,2024-03-13,593.71,health,medicine,upi
+SYN00062,2024-03-14,211.21,food,dinner out,card
+SYN00063,2024-03-15,769.38,bills,electricity,net banking
+SYN00064,2024-03-17,211.96,travelling,fuel,cash
+SYN00065,2024-03-20,261.99,food,lunch,upi
+SYN00066,2024-03-24,271.43,food,dinner out,upi
+SYN00067,2024-03-27,861.14,groceries,milk and eggs,upi
+SYN00068,2024-03-27,138.62,travelling,metro,upi
+SYN00069,2024-03-29,174.9,food,dinner out,card
+SYN00070,2024-03-31,155.32,travelling,fuel,upi
+SYN00071,2024-04-01,8000.0,rent,monthly rent,upi
+SYN00072,2024-04-02,131.4,food,dosa,upi
+SYN00073,2024-04-02,148.77,food,coffee,upi
+SYN00074,2024-04-02,139.22,food,coffee,upi
+SYN00075,2024-04-03,135.05,food,coffee,upi
+SYN00076,2024-04-04,447.29,entertainment,movie,upi
+SYN00077,2024-04-04,4739.28,groceries,vegetables,net banking
+SYN00078,2024-04-05,309.98,food,dosa,upi
+SYN00079,2024-04-05,428.87,entertainment,streaming,upi
+SYN00080,2024-04-07,429.09,groceries,vegetables,upi
+SYN00081,2024-04-08,322.88,food,dosa,upi
+SYN00082,2024-04-08,1135.83,shopping,accessories,upi
+SYN00083,2024-04-08,1454.58,food,coffee,upi
+SYN00084,2024-04-08,71.52,food,lunch,upi
+SYN00085,2024-04-09,97.57,travelling,cab,upi
+SYN00086,2024-04-10,673.07,shopping,clothes,card
+SYN00087,2024-04-10,1105.49,entertainment,movie,upi
+SYN00088,2024-04-11,1634.21,groceries,milk and eggs,upi
+SYN00089,2024-04-12,380.98,travelling,fuel,card
+SYN00090,2024-04-12,429.49,groceries,supermarket,upi
+SYN00091,2024-04-13,302.5,food,dinner out,upi
+SYN00092,2024-04-13,181.31,travelling,fuel,upi
+SYN00093,2024-04-13,166.59,food,dosa,upi
+SYN00094,2024-04-13,2846.98,shopping,clothes,upi
+SYN00095,2024-04-14,1368.42,shopping,clothes,net banking
+SYN00096,2024-04-15,211.4,food,coffee,net banking
+SYN00097,2024-04-16,181.24,travelling,metro,net banking
+SYN00098,2024-04-18,94.02,travelling,fuel,upi
+SYN00099,2024-04-19,117.74,food,dosa,upi
+SYN00100,2024-04-21,423.23,entertainment,streaming,upi
+SYN00101,2024-04-23,367.43,food,dinner out,upi
+SYN00102,2024-04-25,2014.35,shopping,home items,upi
+SYN00103,2024-04-25,221.34,travelling,bus ticket,upi
+SYN00104,2024-04-26,797.75,bills,electricity,upi
+SYN00105,2024-04-26,1264.15,shopping,home items,upi
+SYN00106,2024-04-26,716.75,groceries,milk and eggs,upi
+SYN00107,2024-04-27,124.45,food,dinner out,card
+SYN00108,2024-04-28,527.6,entertainment,movie,upi
+SYN00109,2024-04-29,281.22,groceries,supermarket,cash
+SYN00110,2024-04-30,372.96,travelling,cab,upi
+SYN00111,2024-05-01,8000.0,rent,monthly rent,upi
+SYN00112,2024-05-04,287.74,entertainment,games,upi
+SYN00113,2024-05-04,2596.34,shopping,home items,upi
+SYN00114,2024-05-05,551.32,food,lunch,upi
+SYN00115,2024-05-06,1431.01,groceries,milk and eggs,upi
+SYN00116,2024-05-06,766.19,groceries,supermarket,card
+SYN00117,2024-05-07,1005.28,groceries,supermarket,upi
+SYN00118,2024-05-08,978.33,groceries,supermarket,upi
+SYN00119,2024-05-09,1152.0,shopping,clothes,cash
+SYN00120,2024-05-09,260.32,food,dosa,upi
+SYN00121,2024-05-09,307.02,food,lunch,card
+SYN00122,2024-05-10,252.92,food,dosa,upi
+SYN00123,2024-05-10,112.45,food,lunch,upi
+SYN00124,2024-05-11,623.11,health,clinic visit,upi
+SYN00125,2024-05-13,196.99,food,lunch,upi
+SYN00126,2024-05-13,503.72,entertainment,streaming,card
+SYN00127,2024-05-14,311.36,health,clinic visit,upi
+SYN00128,2024-05-14,177.32,food,coffee,upi
+SYN00129,2024-05-15,193.21,travelling,fuel,upi
+SYN00130,2024-05-16,188.25,food,dosa,cash
+SYN00131,2024-05-18,1431.46,shopping,accessories,cash
+SYN00132,2024-05-19,680.7,groceries,vegetables,cash
+SYN00133,2024-05-19,2065.46,health,medicine,card
+SYN00134,2024-05-20,227.83,food,dinner out,card
+SYN00135,2024-05-21,834.63,groceries,vegetables,upi
+SYN00136,2024-05-21,2079.11,shopping,home items,cash
+SYN00137,2024-05-22,611.85,travelling,cab,upi
+SYN00138,2024-05-23,142.61,food,lunch,upi
+SYN00139,2024-05-24,234.88,travelling,cab,card
+SYN00140,2024-05-24,1207.27,health,medicine,upi
+SYN00141,2024-05-24,835.25,travelling,fuel,upi
+SYN00142,2024-05-26,295.42,food,lunch,upi
+SYN00143,2024-05-27,339.21,food,dosa,upi
+SYN00144,2024-05-29,281.18,food,coffee,cash
+SYN00145,2024-05-30,330.28,travelling,cab,upi
+SYN00146,2024-06-01,522.78,groceries,vegetables,cash
+SYN00147,2024-06-01,5551.75,groceries,vegetables,upi
+SYN00148,2024-06-01,635.03,bills,electricity,card
+SYN00149,2024-06-01,72.61,entertainment,games,upi
+SYN00150,2024-06-01,2676.72,shopping,home items,cash
+SYN00151,2024-06-01,8000.0,rent,monthly rent,upi
+SYN00152,2024-06-02,349.26,food,dosa,upi
+SYN00153,2024-06-02,208.62,food,lunch,upi
+SYN00154,2024-06-02,130.69,food,coffee,upi
+SYN00155,2024-06-03,76.93,travelling,bus ticket,upi
+SYN00156,2024-06-05,720.71,groceries,milk and eggs,card
+SYN00157,2024-06-06,303.47,travelling,bus ticket,cash
+SYN00158,2024-06-06,617.23,entertainment,movie,card
+SYN00159,2024-06-06,1533.7,shopping,home items,upi
+SYN00160,2024-06-07,1035.57,shopping,accessories,upi
+SYN00161,2024-06-08,1175.81,shopping,clothes,cash
+SYN00162,2024-06-10,116.21,travelling,cab,cash
+SYN00163,2024-06-10,650.88,groceries,vegetables,upi
+SYN00164,2024-06-11,283.36,travelling,bus ticket,net banking
+SYN00165,2024-06-14,452.5,food,coffee,upi
+SYN00166,2024-06-14,132.04,food,coffee,cash
+SYN00167,2024-06-15,185.9,food,dosa,net banking
+SYN00168,2024-06-16,900.21,shopping,home items,card
+SYN00169,2024-06-16,337.07,travelling,cab,upi
+SYN00170,2024-06-16,1017.74,bills,internet,card
+SYN00171,2024-06-17,518.95,groceries,supermarket,upi
+SYN00172,2024-06-18,736.8,entertainment,streaming,cash
+SYN00173,2024-06-19,1102.81,bills,internet,upi
+SYN00174,2024-06-19,680.51,groceries,supermarket,card
+SYN00175,2024-06-21,168.14,food,dosa,cash
+SYN00176,2024-06-21,379.77,education,online course,upi
+SYN00177,2024-06-24,4221.25,shopping,home items,upi
+SYN00178,2024-06-24,230.36,travelling,metro,card
+SYN00179,2024-06-25,164.14,travelling,bus ticket,upi
+SYN00180,2024-06-28,2068.66,entertainment,games,upi
+SYN00181,2024-06-29,2435.44,shopping,home items,upi
+SYN00182,2024-06-29,196.17,food,coffee,upi
+SYN00183,2024-06-29,246.42,food,dosa,card
+SYN00184,2024-06-30,1384.35,bills,mobile recharge,card
+SYN00185,2024-06-30,273.12,food,dosa,upi
+SYN00186,2024-07-01,8000.0,rent,monthly rent,upi
+SYN00187,2024-07-01,77.8,travelling,fuel,upi
+SYN00188,2024-07-02,191.57,food,lunch,upi
+SYN00189,2024-07-04,200.57,travelling,bus ticket,card
+SYN00190,2024-07-05,768.44,education,online course,upi
+SYN00191,2024-07-06,1685.45,education,online course,upi
+SYN00192,2024-07-08,850.84,groceries,milk and eggs,cash
+SYN00193,2024-07-09,521.84,shopping,accessories,upi
+SYN00194,2024-07-09,948.68,groceries,milk and eggs,card
+SYN00195,2024-07-10,583.34,groceries,milk and eggs,upi
+SYN00196,2024-07-11,793.21,entertainment,movie,upi
+SYN00197,2024-07-12,1858.69,food,dinner out,upi
+SYN00198,2024-07-12,994.03,shopping,home items,card
+SYN00199,2024-07-14,194.74,food,coffee,cash
+SYN00200,2024-07-15,394.54,entertainment,movie,upi
+SYN00201,2024-07-16,1160.69,groceries,vegetables,upi
+SYN00202,2024-07-17,264.09,groceries,supermarket,upi
+SYN00203,2024-07-17,1047.57,shopping,home items,card
+SYN00204,2024-07-18,368.24,food,lunch,card
+SYN00205,2024-07-18,1607.8,shopping,accessories,card
+SYN00206,2024-07-19,942.18,education,books,cash
+SYN00207,2024-07-24,650.39,groceries,supermarket,upi
+SYN00208,2024-07-26,221.5,entertainment,streaming,card
+SYN00209,2024-07-29,786.36,travelling,cab,card
+SYN00210,2024-07-29,103.54,food,dinner out,upi
+SYN00211,2024-07-31,123.84,food,lunch,cash
+SYN00212,2024-07-31,133.58,food,lunch,upi
+SYN00213,2024-08-01,8000.0,rent,monthly rent,card
+SYN00214,2024-08-02,196.79,travelling,fuel,card
+SYN00215,2024-08-04,81.5,travelling,bus ticket,cash
+SYN00216,2024-08-06,218.83,food,dinner out,upi
+SYN00217,2024-08-06,1004.26,bills,internet,upi
+SYN00218,2024-08-08,1022.85,groceries,milk and eggs,cash
+SYN00219,2024-08-08,578.55,food,dosa,cash
+SYN00220,2024-08-09,438.74,travelling,metro,upi
+SYN00221,2024-08-09,172.52,food,lunch,card
+SYN00222,2024-08-09,688.45,food,coffee,upi
+SYN00223,2024-08-09,321.22,entertainment,movie,card
+SYN00224,2024-08-15,200.47,food,dinner out,cash
+SYN00225,2024-08-22,110.46,food,dosa,upi
+SYN00226,2024-08-25,426.71,food,dinner out,upi
+SYN00227,2024-08-27,552.66,entertainment,streaming,net banking
+SYN00228,2024-09-01,8000.0,rent,monthly rent,cash
+SYN00229,2024-09-01,902.25,groceries,vegetables,cash
+SYN00230,2024-09-05,675.8,groceries,milk and eggs,upi
+SYN00231,2024-09-05,252.82,travelling,fuel,net banking
+SYN00232,2024-09-06,182.89,travelling,metro,upi
+SYN00233,2024-09-08,511.85,groceries,milk and eggs,upi
+SYN00234,2024-09-08,416.6,food,lunch,upi
+SYN00235,2024-09-11,356.84,food,dosa,cash
+SYN00236,2024-09-11,523.26,bills,mobile recharge,cash
+SYN00237,2024-09-12,116.48,travelling,cab,card
+SYN00238,2024-09-14,1160.54,shopping,clothes,card
+SYN00239,2024-09-14,638.82,groceries,vegetables,upi
+SYN00240,2024-09-15,454.09,food,lunch,upi
+SYN00241,2024-09-15,1093.86,bills,internet,upi
+SYN00242,2024-09-15,174.73,travelling,bus ticket,upi
+SYN00243,2024-09-17,223.89,travelling,cab,upi
+SYN00244,2024-09-17,182.54,travelling,fuel,cash
+SYN00245,2024-09-18,164.38,entertainment,games,card
+SYN00246,2024-09-19,249.35,food,coffee,cash
+SYN00247,2024-09-20,180.61,food,lunch,upi
+SYN00248,2024-09-20,941.87,groceries,milk and eggs,upi
+SYN00249,2024-09-23,233.12,health,clinic visit,upi
+SYN00250,2024-09-24,135.77,food,dinner out,upi
+SYN00251,2024-09-25,299.1,food,dosa,upi
+SYN00252,2024-09-25,40.63,travelling,fuel,upi
+SYN00253,2024-09-27,555.9,groceries,supermarket,upi
+SYN00254,2024-09-28,758.81,shopping,home items,card
+SYN00255,2024-09-29,406.58,entertainment,movie,upi
+SYN00256,2024-09-30,321.72,groceries,milk and eggs,upi
+SYN00257,2024-09-30,1110.6,groceries,supermarket,upi
+SYN00258,2024-10-01,8000.0,rent,monthly rent,upi
+SYN00259,2024-10-03,741.59,groceries,supermarket,upi
+SYN00260,2024-10-05,120.43,food,lunch,upi
+SYN00261,2024-10-06,705.56,health,medicine,card
+SYN00262,2024-10-08,427.97,food,coffee,upi
+SYN00263,2024-10-12,111.52,travelling,cab,cash
+SYN00264,2024-10-13,96.88,travelling,metro,upi
+SYN00265,2024-10-15,213.57,food,dinner out,upi
+SYN00266,2024-10-17,407.99,food,coffee,upi
+SYN00267,2024-10-18,441.88,food,coffee,upi
+SYN00268,2024-10-18,132.78,travelling,metro,upi
+SYN00269,2024-10-20,548.38,groceries,vegetables,cash
+SYN00270,2024-10-22,254.74,food,coffee,upi
+SYN00271,2024-10-22,1331.56,health,medicine,card
+SYN00272,2024-10-23,953.63,entertainment,games,upi
+SYN00273,2024-10-24,591.32,health,medicine,upi
+SYN00274,2024-10-26,214.37,travelling,bus ticket,upi
+SYN00275,2024-10-28,318.19,shopping,home items,upi
+SYN00276,2024-10-29,678.14,groceries,supermarket,upi
+SYN00277,2024-10-29,364.42,food,lunch,net banking
+SYN00278,2024-10-29,129.99,travelling,fuel,card
+SYN00279,2024-10-30,781.53,food,dosa,net banking
+SYN00280,2024-11-01,8000.0,rent,monthly rent,upi
+SYN00281,2024-11-01,589.6,bills,mobile recharge,cash
+SYN00282,2024-11-02,278.12,food,lunch,card
+SYN00283,2024-11-03,209.87,travelling,metro,card
+SYN00284,2024-11-03,244.91,travelling,fuel,net banking
+SYN00285,2024-11-04,1183.45,entertainment,streaming,card
+SYN00286,2024-11-06,938.93,food,dinner out,cash
+SYN00287,2024-11-07,589.47,groceries,milk and eggs,card
+SYN00288,2024-11-07,620.6,food,lunch,upi
+SYN00289,2024-11-09,983.87,groceries,milk and eggs,card
+SYN00290,2024-11-10,723.14,groceries,vegetables,upi
+SYN00291,2024-11-10,171.91,groceries,supermarket,cash
+SYN00292,2024-11-10,268.98,food,coffee,cash
+SYN00293,2024-11-11,764.51,groceries,supermarket,upi
+SYN00294,2024-11-11,286.6,food,dinner out,upi
+SYN00295,2024-11-12,566.24,groceries,milk and eggs,upi
+SYN00296,2024-11-13,397.44,food,dinner out,upi
+SYN00297,2024-11-16,617.44,groceries,milk and eggs,upi
+SYN00298,2024-11-18,525.39,travelling,fuel,card
+SYN00299,2024-11-18,359.49,health,clinic visit,card
+SYN00300,2024-11-20,642.81,entertainment,streaming,cash
+SYN00301,2024-11-20,127.27,food,dosa,upi
+SYN00302,2024-11-22,305.94,food,lunch,upi
+SYN00303,2024-11-23,878.4,food,coffee,upi
+SYN00304,2024-11-24,722.72,food,dosa,cash
+SYN00305,2024-11-25,477.77,food,coffee,upi
+SYN00306,2024-11-25,993.64,bills,mobile recharge,upi
+SYN00307,2024-11-26,94.63,travelling,cab,upi
+SYN00308,2024-11-26,226.32,food,lunch,cash
+SYN00309,2024-11-28,818.1,shopping,accessories,upi
+SYN00310,2024-11-29,503.78,groceries,supermarket,card
+SYN00311,2024-11-30,277.06,food,dosa,card
+SYN00312,2024-12-01,8000.0,rent,monthly rent,card
+SYN00313,2024-12-03,215.31,food,lunch,upi
+SYN00314,2024-12-04,289.37,food,dosa,upi
+SYN00315,2024-12-05,304.88,groceries,vegetables,upi
+SYN00316,2024-12-05,564.05,groceries,milk and eggs,upi
+SYN00317,2024-12-07,153.67,education,online course,card
+SYN00318,2024-12-08,1991.11,shopping,home items,upi
+SYN00319,2024-12-08,75.66,food,dosa,upi
+SYN00320,2024-12-09,486.54,travelling,cab,upi
+SYN00321,2024-12-10,136.17,food,lunch,card
+SYN00322,2024-12-11,1987.1,education,online course,upi
+SYN00323,2024-12-11,247.67,food,coffee,card
+SYN00324,2024-12-12,527.51,bills,mobile recharge,upi
+SYN00325,2024-12-13,268.11,food,dinner out,net banking
+SYN00326,2024-12-14,481.86,health,medicine,card
+SYN00327,2024-12-16,135.68,travelling,fuel,upi
+SYN00328,2024-12-16,180.84,food,coffee,upi
+SYN00329,2024-12-16,174.38,travelling,metro,upi
+SYN00330,2024-12-17,661.27,health,medicine,upi
+SYN00331,2024-12-19,657.39,groceries,supermarket,upi
+SYN00332,2024-12-22,337.93,groceries,milk and eggs,cash
+SYN00333,2024-12-23,367.98,food,coffee,card
+SYN00334,2024-12-24,203.8,food,lunch,upi
+SYN00335,2024-12-26,207.25,food,lunch,card
+SYN00336,2024-12-26,134.44,food,dosa,upi
+SYN00337,2024-12-28,344.64,groceries,milk and eggs,net banking
+SYN00338,2024-12-30,1049.57,education,online course,upi
+SYN00339,2024-12-31,1444.8,bills,electricity,card
+SYN00340,2024-12-31,414.01,food,coffee,cash
+SYN00341,2025-01-01,459.88,food,lunch,upi
+SYN00342,2025-01-01,8500.0,rent,monthly rent,upi
+SYN00343,2025-01-04,850.24,bills,internet,upi
+SYN00344,2025-01-05,228.29,food,lunch,cash
+SYN00345,2025-01-09,2557.16,groceries,milk and eggs,upi
+SYN00346,2025-01-14,489.39,groceries,milk and eggs,card
+SYN00347,2025-01-14,2225.78,shopping,accessories,cash
+SYN00348,2025-01-22,147.73,entertainment,streaming,cash
+SYN00349,2025-01-26,259.19,entertainment,movie,upi
+SYN00350,2025-01-29,1155.12,shopping,clothes,upi
+SYN00351,2025-01-30,1992.08,shopping,home items,card
+SYN00352,2025-02-01,322.5,food,dinner out,upi
+SYN00353,2025-02-01,78.93,travelling,metro,cash
+SYN00354,2025-02-01,8500.0,rent,monthly rent,upi
+SYN00355,2025-02-02,653.02,groceries,milk and eggs,upi
+SYN00356,2025-02-04,943.16,shopping,home items,cash
+SYN00357,2025-02-04,882.45,shopping,accessories,upi
+SYN00358,2025-02-04,442.94,shopping,clothes,upi
+SYN00359,2025-02-05,1952.27,bills,mobile recharge,upi
+SYN00360,2025-02-05,1177.76,groceries,supermarket,upi
+SYN00361,2025-02-08,689.62,groceries,supermarket,cash
+SYN00362,2025-02-09,123.42,travelling,bus ticket,upi
+SYN00363,2025-02-09,208.13,food,lunch,upi
+SYN00364,2025-02-09,335.67,groceries,milk and eggs,upi
+SYN00365,2025-02-12,217.28,food,coffee,net banking
+SYN00366,2025-02-12,321.18,food,dosa,upi
+SYN00367,2025-02-12,139.66,food,dinner out,net banking
+SYN00368,2025-02-15,1070.57,shopping,clothes,cash
+SYN00369,2025-02-15,1286.23,shopping,accessories,upi
+SYN00370,2025-02-18,4304.29,shopping,accessories,cash
+SYN00371,2025-02-19,132.68,food,lunch,card
+SYN00372,2025-02-20,1328.21,shopping,accessories,upi
+SYN00373,2025-02-22,774.45,groceries,vegetables,upi
+SYN00374,2025-02-24,152.88,entertainment,games,cash
+SYN00375,2025-02-27,140.55,food,dinner out,cash
+SYN00376,2025-03-01,8500.0,rent,monthly rent,card
+SYN00377,2025-03-03,315.78,food,coffee,net banking
+SYN00378,2025-03-06,115.94,food,lunch,upi
+SYN00379,2025-03-10,244.86,food,coffee,cash
+SYN00380,2025-03-14,199.38,travelling,cab,cash
+SYN00381,2025-03-15,167.77,travelling,fuel,upi
+SYN00382,2025-03-17,1239.64,shopping,clothes,upi
+SYN00383,2025-03-17,1039.84,groceries,vegetables,upi
+SYN00384,2025-03-20,357.46,entertainment,games,cash
+SYN00385,2025-03-20,300.42,food,coffee,upi
+SYN00386,2025-03-22,175.75,food,coffee,card
+SYN00387,2025-03-22,364.43,food,dinner out,upi
+SYN00388,2025-03-23,532.29,travelling,metro,upi
+SYN00389,2025-03-24,129.51,food,dinner out,card
+SYN00390,2025-03-25,101.18,travelling,metro,upi
+SYN00391,2025-03-25,355.3,food,dosa,cash
+SYN00392,2025-03-26,909.66,shopping,home items,upi
+SYN00393,2025-03-26,1140.27,groceries,supermarket,cash
+SYN00394,2025-03-30,244.6,food,dinner out,upi
+SYN00395,2025-03-30,757.51,groceries,milk and eggs,net banking
+SYN00396,2025-03-31,1172.62,bills,internet,card
+SYN00397,2025-03-31,789.14,groceries,milk and eggs,upi
+SYN00398,2025-04-01,8500.0,rent,monthly rent,upi
+SYN00399,2025-04-01,232.28,food,dosa,upi
+SYN00400,2025-04-02,200.27,food,dinner out,card
+SYN00401,2025-04-02,175.94,food,dosa,cash
+SYN00402,2025-04-02,974.77,shopping,home items,upi
+SYN00403,2025-04-03,405.38,shopping,home items,upi
+SYN00404,2025-04-08,1977.8,shopping,accessories,card
+SYN00405,2025-04-10,267.41,food,dinner out,upi
+SYN00406,2025-04-12,284.25,travelling,cab,card
+SYN00407,2025-04-14,163.16,travelling,cab,upi
+SYN00408,2025-04-16,321.88,food,coffee,card
+SYN00409,2025-04-17,358.58,food,dosa,net banking
+SYN00410,2025-04-17,1193.74,bills,internet,upi
+SYN00411,2025-04-18,286.92,food,lunch,upi
+SYN00412,2025-04-18,163.37,travelling,bus ticket,upi
+SYN00413,2025-04-19,630.34,shopping,home items,card
+SYN00414,2025-04-19,173.86,food,dosa,upi
+SYN00415,2025-04-19,247.74,entertainment,movie,cash
+SYN00416,2025-04-19,261.79,food,dosa,card
+SYN00417,2025-04-20,295.73,food,coffee,upi
+SYN00418,2025-04-20,580.68,entertainment,movie,cash
+SYN00419,2025-04-22,422.91,groceries,supermarket,upi
+SYN00420,2025-04-22,1000.08,bills,internet,cash
+SYN00421,2025-04-23,853.57,bills,internet,upi
+SYN00422,2025-04-24,131.83,travelling,metro,card
+SYN00423,2025-04-24,212.33,health,clinic visit,cash
+SYN00424,2025-04-25,331.46,groceries,supermarket,cash
+SYN00425,2025-04-27,560.98,groceries,vegetables,cash
+SYN00426,2025-04-28,100.8,travelling,cab,upi
+SYN00427,2025-04-28,625.75,entertainment,games,cash
+SYN00428,2025-04-29,52.33,travelling,cab,card
+SYN00429,2025-05-01,107.38,food,lunch,card
+SYN00430,2025-05-01,8500.0,rent,monthly rent,upi
+SYN00431,2025-05-02,361.49,entertainment,movie,upi
+SYN00432,2025-05-02,917.5,bills,mobile recharge,card
+SYN00433,2025-05-03,251.03,food,coffee,upi
+SYN00434,2025-05-03,754.86,bills,internet,card
+SYN00435,2025-05-03,864.95,entertainment,movie,cash
+SYN00436,2025-05-03,1092.96,groceries,supermarket,cash
+SYN00437,2025-05-05,389.69,food,dinner out,upi
+SYN00438,2025-05-06,672.13,groceries,milk and eggs,cash
+SYN00439,2025-05-07,1877.62,shopping,home items,upi
+SYN00440,2025-05-07,190.59,food,dinner out,upi
+SYN00441,2025-05-10,520.09,food,dinner out,cash
+SYN00442,2025-05-11,339.98,entertainment,streaming,upi
+SYN00443,2025-05-11,126.21,food,coffee,upi
+SYN00444,2025-05-13,94.68,food,coffee,upi
+SYN00445,2025-05-13,634.21,food,dosa,upi
+SYN00446,2025-05-13,95.94,food,dinner out,cash
+SYN00447,2025-05-14,751.11,entertainment,streaming,upi
+SYN00448,2025-05-16,201.35,travelling,bus ticket,upi
+SYN00449,2025-05-16,207.23,food,dosa,card
+SYN00450,2025-05-16,619.63,groceries,supermarket,upi
+SYN00451,2025-05-16,262.72,food,lunch,card
+SYN00452,2025-05-17,544.68,food,dosa,cash
+SYN00453,2025-05-18,259.96,food,dinner out,card
+SYN00454,2025-05-19,743.99,groceries,vegetables,cash
+SYN00455,2025-05-19,178.59,travelling,cab,upi
+SYN00456,2025-05-20,1573.82,shopping,clothes,cash
+SYN00457,2025-05-20,180.61,travelling,bus ticket,upi
+SYN00458,2025-05-21,208.14,travelling,fuel,upi
+SYN00459,2025-05-21,301.69,travelling,fuel,card
+SYN00460,2025-05-24,167.16,food,dinner out,upi
+SYN00461,2025-05-25,1176.38,groceries,vegetables,cash
+SYN00462,2025-05-25,1259.11,education,books,card
+SYN00463,2025-05-25,408.8,food,lunch,net banking
+SYN00464,2025-05-28,311.94,food,dinner out,upi
+SYN00465,2025-05-28,516.46,food,coffee,upi
+SYN00466,2025-05-29,482.87,groceries,milk and eggs,card
+SYN00467,2025-05-30,228.52,entertainment,streaming,upi
+SYN00468,2025-06-01,8500.0,rent,monthly rent,upi
+SYN00469,2025-06-01,528.59,entertainment,games,card
+SYN00470,2025-06-02,324.29,food,coffee,net banking
+SYN00471,2025-06-03,227.69,travelling,metro,card
+SYN00472,2025-06-03,959.89,groceries,supermarket,upi
+SYN00473,2025-06-04,1632.13,groceries,supermarket,upi
+SYN00474,2025-06-06,681.15,bills,mobile recharge,card
+SYN00475,2025-06-06,663.64,entertainment,streaming,upi
+SYN00476,2025-06-07,973.23,food,dosa,upi
+SYN00477,2025-06-09,312.14,food,lunch,upi
+SYN00478,2025-06-11,639.22,shopping,accessories,upi
+SYN00479,2025-06-15,779.01,groceries,milk and eggs,upi
+SYN00480,2025-06-17,377.73,food,dinner out,upi
+SYN00481,2025-06-18,899.52,bills,internet,card
+SYN00482,2025-06-18,204.61,food,lunch,upi
+SYN00483,2025-06-20,122.59,food,dosa,card
+SYN00484,2025-06-21,147.57,food,dosa,upi
+SYN00485,2025-06-22,130.98,food,dinner out,cash
+SYN00486,2025-06-22,927.12,bills,internet,upi
+SYN00487,2025-06-23,294.66,food,dinner out,upi
+SYN00488,2025-06-25,1219.62,bills,internet,upi
+SYN00489,2025-06-25,737.25,entertainment,streaming,upi
+SYN00490,2025-06-27,989.18,education,books,upi
+SYN00491,2025-06-28,303.19,travelling,bus ticket,cash
+SYN00492,2025-06-29,101.78,travelling,fuel,cash
+SYN00493,2025-06-29,283.47,food,dinner out,upi
+SYN00494,2025-06-30,297.85,food,dosa,upi
+SYN00495,2025-07-01,503.35,entertainment,games,card
+SYN00496,2025-07-01,238.41,food,dosa,card
+SYN00497,2025-07-01,8500.0,rent,monthly rent,upi
+SYN00498,2025-07-04,229.96,food,coffee,card
+SYN00499,2025-07-05,400.12,entertainment,games,upi
+SYN00500,2025-07-05,750.56,food,dosa,card
+SYN00501,2025-07-05,245.82,travelling,cab,upi
+SYN00502,2025-07-06,273.54,food,dosa,upi
+SYN00503,2025-07-06,2147.07,bills,electricity,upi
+SYN00504,2025-07-07,795.91,shopping,clothes,card
+SYN00505,2025-07-09,248.53,food,coffee,upi
+SYN00506,2025-07-09,114.8,travelling,cab,cash
+SYN00507,2025-07-10,275.38,food,coffee,cash
+SYN00508,2025-07-14,774.49,shopping,home items,card
+SYN00509,2025-07-16,904.6,groceries,milk and eggs,upi
+SYN00510,2025-07-16,1200.36,education,books,upi
+SYN00511,2025-07-17,764.45,bills,electricity,upi
+SYN00512,2025-07-17,424.25,groceries,vegetables,card
+SYN00513,2025-07-19,968.91,bills,electricity,cash
+SYN00514,2025-07-21,315.26,food,lunch,upi
+SYN00515,2025-07-22,62.41,travelling,cab,cash
+SYN00516,2025-07-23,1177.17,shopping,home items,upi
+SYN00517,2025-07-23,882.08,groceries,vegetables,upi
+SYN00518,2025-07-25,213.1,food,dosa,upi
+SYN00519,2025-07-25,141.5,food,dinner out,card
+SYN00520,2025-07-25,477.81,groceries,milk and eggs,upi
+SYN00521,2025-07-26,904.51,groceries,milk and eggs,upi
+SYN00522,2025-07-29,145.12,travelling,cab,cash
+SYN00523,2025-08-01,8500.0,rent,monthly rent,upi
+SYN00524,2025-08-03,983.3,groceries,vegetables,upi
+SYN00525,2025-08-03,1533.77,groceries,vegetables,upi
+SYN00526,2025-08-04,1104.77,shopping,clothes,upi
+SYN00527,2025-08-05,499.62,entertainment,streaming,upi
+SYN00528,2025-08-05,275.25,entertainment,games,upi
+SYN00529,2025-08-08,424.26,groceries,supermarket,card
+SYN00530,2025-08-08,270.1,travelling,fuel,upi
+SYN00531,2025-08-09,701.64,shopping,accessories,card
+SYN00532,2025-08-10,709.78,shopping,home items,upi
+SYN00533,2025-08-13,522.84,education,books,upi
+SYN00534,2025-08-13,171.0,food,dosa,upi
+SYN00535,2025-08-14,226.91,food,coffee,upi
+SYN00536,2025-08-15,1690.3,shopping,home items,upi
+SYN00537,2025-08-16,265.54,travelling,cab,upi
+SYN00538,2025-08-16,404.7,groceries,supermarket,cash
+SYN00539,2025-08-18,249.88,food,coffee,cash
+SYN00540,2025-08-18,316.12,food,dosa,upi
+SYN00541,2025-08-18,561.31,groceries,milk and eggs,card
+SYN00542,2025-08-19,1036.93,groceries,vegetables,card
+SYN00543,2025-08-20,393.87,education,books,cash
+SYN00544,2025-08-20,1201.23,groceries,supermarket,upi
+SYN00545,2025-08-20,547.85,entertainment,movie,upi
+SYN00546,2025-08-22,1489.55,entertainment,games,upi
+SYN00547,2025-08-27,291.55,food,dinner out,upi
+SYN00548,2025-08-27,417.54,food,dinner out,upi
+SYN00549,2025-08-28,327.84,entertainment,movie,cash
+SYN00550,2025-08-28,149.44,food,lunch,cash
+SYN00551,2025-08-29,238.14,travelling,fuel,upi
+SYN00552,2025-08-29,1231.77,groceries,supermarket,upi
+SYN00553,2025-08-29,548.47,entertainment,movie,upi
+SYN00554,2025-08-29,237.7,travelling,fuel,upi
+SYN00555,2025-08-30,1883.18,groceries,vegetables,card
+SYN00556,2025-08-31,412.41,food,dosa,upi
+SYN00557,2025-09-01,8500.0,rent,monthly rent,cash
+SYN00558,2025-09-03,869.36,groceries,vegetables,net banking
+SYN00559,2025-09-08,384.42,food,dinner out,card
+SYN00560,2025-09-09,1378.59,food,dosa,card
+SYN00561,2025-09-09,1399.12,education,online course,upi
+SYN00562,2025-09-09,488.64,food,coffee,upi
+SYN00563,2025-09-12,349.94,food,dosa,upi
+SYN00564,2025-09-13,165.01,food,dosa,card
+SYN00565,2025-09-16,277.05,travelling,bus ticket,upi
+SYN00566,2025-09-16,668.55,bills,mobile recharge,cash
+SYN00567,2025-09-17,426.89,food,dinner out,upi
+SYN00568,2025-09-17,104.84,travelling,metro,upi
+SYN00569,2025-09-20,1341.15,groceries,supermarket,upi
+SYN00570,2025-09-23,112.31,travelling,fuel,net banking
+SYN00571,2025-09-23,220.19,food,lunch,upi
+SYN00572,2025-09-25,181.13,travelling,bus ticket,upi
+SYN00573,2025-09-25,458.93,bills,electricity,upi
+SYN00574,2025-09-26,501.83,shopping,home items,card
+SYN00575,2025-09-27,242.24,health,clinic visit,net banking
+SYN00576,2025-09-27,675.19,groceries,supermarket,upi
+SYN00577,2025-09-30,272.13,food,lunch,cash
+SYN00578,2025-10-01,8500.0,rent,monthly rent,upi
+SYN00579,2025-10-04,146.36,travelling,fuel,card
+SYN00580,2025-10-04,146.0,travelling,bus ticket,upi
+SYN00581,2025-10-06,125.55,travelling,fuel,upi
+SYN00582,2025-10-07,71.0,travelling,bus ticket,card
+SYN00583,2025-10-08,45.97,travelling,cab,upi
+SYN00584,2025-10-09,68.69,travelling,metro,upi
+SYN00585,2025-10-10,1316.02,entertainment,movie,cash
+SYN00586,2025-10-11,241.78,groceries,supermarket,net banking
+SYN00587,2025-10-13,483.55,travelling,fuel,upi
+SYN00588,2025-10-14,936.18,food,lunch,card
+SYN00589,2025-10-15,1564.26,groceries,vegetables,cash
+SYN00590,2025-10-16,702.91,entertainment,streaming,upi
+SYN00591,2025-10-17,408.48,entertainment,movie,cash
+SYN00592,2025-10-17,974.28,bills,electricity,upi
+SYN00593,2025-10-20,297.39,travelling,bus ticket,cash
+SYN00594,2025-10-21,259.65,food,dosa,upi
+SYN00595,2025-10-22,511.04,entertainment,streaming,upi
+SYN00596,2025-10-24,843.45,bills,internet,upi
+SYN00597,2025-10-24,524.88,groceries,vegetables,upi
+SYN00598,2025-10-25,169.32,food,lunch,cash
+SYN00599,2025-10-29,229.75,food,dosa,net banking
+SYN00600,2025-10-30,283.84,travelling,metro,upi
+SYN00601,2025-10-31,837.73,bills,electricity,upi
+SYN00602,2025-10-31,680.09,entertainment,games,upi
+SYN00603,2025-11-01,8500.0,rent,monthly rent,upi
+SYN00604,2025-11-02,308.34,food,lunch,upi
+SYN00605,2025-11-02,301.42,travelling,metro,cash
+SYN00606,2025-11-02,217.39,travelling,fuel,cash
+SYN00607,2025-11-04,478.83,food,dinner out,upi
+SYN00608,2025-11-04,652.17,groceries,supermarket,upi
+SYN00609,2025-11-04,326.11,food,dosa,card
+SYN00610,2025-11-10,604.44,food,lunch,upi
+SYN00611,2025-11-10,856.83,groceries,vegetables,upi
+SYN00612,2025-11-12,475.44,travelling,bus ticket,upi
+SYN00613,2025-11-16,525.62,groceries,supermarket,upi
+SYN00614,2025-11-17,309.25,travelling,bus ticket,upi
+SYN00615,2025-11-18,3596.09,shopping,accessories,card
+SYN00616,2025-11-19,3114.09,food,coffee,upi
+SYN00617,2025-11-19,167.68,travelling,fuel,card
+SYN00618,2025-11-19,894.73,bills,electricity,upi
+SYN00619,2025-11-21,579.69,food,dosa,cash
+SYN00620,2025-11-22,1768.42,shopping,home items,upi
+SYN00621,2025-11-23,211.81,food,lunch,upi
+SYN00622,2025-11-24,915.34,groceries,supermarket,upi
+SYN00623,2025-11-24,306.04,travelling,cab,upi
+SYN00624,2025-11-24,279.34,food,coffee,upi
+SYN00625,2025-11-24,69.67,travelling,metro,card
+SYN00626,2025-11-24,235.44,entertainment,movie,upi
+SYN00627,2025-11-26,1005.31,groceries,vegetables,upi
+SYN00628,2025-11-26,799.08,entertainment,games,upi
+SYN00629,2025-11-26,575.45,food,coffee,cash
+SYN00630,2025-11-27,839.68,groceries,vegetables,cash
+SYN00631,2025-11-30,449.59,food,dosa,card
+SYN00632,2025-12-01,8500.0,rent,monthly rent,card
+SYN00633,2025-12-03,933.27,bills,electricity,card
+SYN00634,2025-12-03,1218.14,groceries,supermarket,card
+SYN00635,2025-12-04,378.38,food,coffee,upi
+SYN00636,2025-12-10,784.22,entertainment,streaming,card
+SYN00637,2025-12-11,1382.31,shopping,clothes,cash
+SYN00638,2025-12-11,1124.14,education,online course,upi
+SYN00639,2025-12-13,741.63,shopping,clothes,card
+SYN00640,2025-12-13,533.61,travelling,cab,upi
+SYN00641,2025-12-14,456.5,entertainment,streaming,upi
+SYN00642,2025-12-16,119.88,food,dosa,upi
+SYN00643,2025-12-16,440.74,groceries,vegetables,card
+SYN00644,2025-12-18,577.52,groceries,supermarket,cash
+SYN00645,2025-12-20,284.9,travelling,fuel,upi
+SYN00646,2025-12-21,800.17,shopping,home items,upi
+SYN00647,2025-12-23,530.2,entertainment,streaming,upi
+SYN00648,2025-12-24,2611.67,shopping,clothes,upi
+SYN00649,2025-12-24,243.95,food,dosa,net banking
+SYN00650,2025-12-25,843.55,entertainment,streaming,upi
+SYN00651,2025-12-25,426.5,food,coffee,upi
+SYN00652,2025-12-26,356.0,entertainment,streaming,upi
+SYN00653,2025-12-27,1560.51,bills,mobile recharge,net banking
+SYN00654,2025-12-27,445.42,groceries,vegetables,upi
+SYN00655,2025-12-28,443.72,food,lunch,card
+SYN00656,2025-12-28,529.31,groceries,supermarket,upi
+SYN00657,2025-12-28,1202.67,travelling,cab,upi
+SYN00658,2025-12-31,374.87,travelling,bus ticket,card
+SYN00659,2026-01-01,9000.0,rent,monthly rent,upi
+SYN00660,2026-01-01,622.65,groceries,milk and eggs,card
+SYN00661,2026-01-02,201.78,food,coffee,upi
+SYN00662,2026-01-03,314.05,food,dosa,card
+SYN00663,2026-01-03,177.52,food,lunch,card
+SYN00664,2026-01-03,515.82,travelling,fuel,card
+SYN00665,2026-01-04,933.56,entertainment,movie,upi
+SYN00666,2026-01-10,533.65,groceries,milk and eggs,card
+SYN00667,2026-01-10,653.54,groceries,vegetables,net banking
+SYN00668,2026-01-10,609.52,shopping,accessories,upi
+SYN00669,2026-01-12,2659.57,shopping,home items,upi
+SYN00670,2026-01-14,220.01,travelling,fuel,cash
+SYN00671,2026-01-14,141.31,food,coffee,upi
+SYN00672,2026-01-15,762.63,health,medicine,card
+SYN00673,2026-01-16,1074.16,education,online course,card
+SYN00674,2026-01-17,1245.99,bills,mobile recharge,upi
+SYN00675,2026-01-18,209.94,travelling,cab,card
+SYN00676,2026-01-19,161.4,travelling,cab,card
+SYN00677,2026-01-19,414.32,food,lunch,upi
+SYN00678,2026-01-19,333.53,groceries,supermarket,cash
+SYN00679,2026-01-20,267.83,entertainment,streaming,upi
+SYN00680,2026-01-23,2526.0,education,online course,upi
+SYN00681,2026-01-25,475.95,groceries,supermarket,cash
+SYN00682,2026-01-28,2065.61,education,books,upi
+SYN00683,2026-01-29,101.37,food,dinner out,cash
+SYN00684,2026-01-31,2190.14,shopping,clothes,upi
+SYN00685,2026-01-31,297.85,entertainment,movie,upi
+SYN00686,2026-02-01,109.66,food,coffee,upi
+SYN00687,2026-02-01,970.43,groceries,supermarket,card
+SYN00688,2026-02-01,9000.0,rent,monthly rent,cash
+SYN00689,2026-02-02,340.18,travelling,fuel,cash
+SYN00690,2026-02-03,2009.04,shopping,home items,net banking
+SYN00691,2026-02-03,202.74,entertainment,games,card
+SYN00692,2026-02-04,1125.27,groceries,supermarket,card
+SYN00693,2026-02-04,182.73,travelling,bus ticket,upi
+SYN00694,2026-02-08,195.4,food,dosa,cash
+SYN00695,2026-02-09,1432.72,groceries,supermarket,card
+SYN00696,2026-02-13,298.67,food,dinner out,cash
+SYN00697,2026-02-14,709.74,groceries,vegetables,upi
+SYN00698,2026-02-14,233.38,food,coffee,upi
+SYN00699,2026-02-20,390.14,travelling,metro,card
+SYN00700,2026-02-22,648.34,groceries,supermarket,upi
+SYN00701,2026-02-22,216.4,food,coffee,upi
+SYN00702,2026-02-23,120.66,travelling,cab,net banking
+SYN00703,2026-02-23,63.88,travelling,cab,upi
+SYN00704,2026-02-25,179.43,food,lunch,upi
+SYN00705,2026-02-25,3233.44,groceries,vegetables,upi
+SYN00706,2026-02-27,232.48,food,lunch,upi
+SYN00707,2026-02-27,286.12,food,dosa,card
+SYN00708,2026-02-27,316.72,travelling,metro,cash
+SYN00709,2026-02-28,74.27,travelling,bus ticket,net banking
+SYN00710,2026-02-28,1603.97,education,books,card
+SYN00711,2026-03-01,9000.0,rent,monthly rent,card
+SYN00712,2026-03-01,693.61,groceries,vegetables,upi
+SYN00713,2026-03-01,937.47,education,books,cash
+SYN00714,2026-03-04,951.93,health,medicine,upi
+SYN00715,2026-03-05,901.58,shopping,accessories,upi
+SYN00716,2026-03-06,362.08,travelling,fuel,net banking
+SYN00717,2026-03-07,569.22,entertainment,movie,cash
+SYN00718,2026-03-08,863.79,education,books,upi
+SYN00719,2026-03-09,118.23,food,dinner out,card
+SYN00720,2026-03-09,1263.96,travelling,bus ticket,upi
+SYN00721,2026-03-13,529.33,food,dinner out,upi
+SYN00722,2026-03-14,66.7,travelling,bus ticket,upi
+SYN00723,2026-03-15,261.24,food,lunch,upi
+SYN00724,2026-03-15,188.36,food,dinner out,upi
+SYN00725,2026-03-16,202.02,food,coffee,upi
+SYN00726,2026-03-16,671.23,health,medicine,upi
+SYN00727,2026-03-16,1088.45,groceries,vegetables,upi
+SYN00728,2026-03-17,211.34,travelling,cab,cash
+SYN00729,2026-03-17,855.91,shopping,home items,card
+SYN00730,2026-03-17,121.96,food,dosa,cash
+SYN00731,2026-03-17,1822.85,food,dinner out,upi
+SYN00732,2026-03-18,605.65,groceries,vegetables,card
+SYN00733,2026-03-18,424.41,groceries,milk and eggs,cash
+SYN00734,2026-03-23,3479.88,shopping,clothes,upi
+SYN00735,2026-03-25,651.49,food,dinner out,upi
+SYN00736,2026-03-25,147.98,food,coffee,upi
+SYN00737,2026-03-26,130.38,food,dinner out,upi
+SYN00738,2026-03-27,789.86,entertainment,games,upi
+SYN00739,2026-03-27,632.74,groceries,supermarket,upi
+SYN00740,2026-03-29,1816.84,education,online course,upi
+SYN00741,2026-03-29,101.85,food,dinner out,card
+SYN00742,2026-03-30,815.25,shopping,clothes,upi
+SYN00743,2026-04-01,9000.0,rent,monthly rent,upi
+SYN00744,2026-04-03,1048.4,shopping,clothes,card
+SYN00745,2026-04-07,2970.31,shopping,home items,upi
+SYN00746,2026-04-08,333.1,health,clinic visit,upi
+SYN00747,2026-04-09,209.12,food,dinner out,upi
+SYN00748,2026-04-10,277.28,travelling,cab,upi
+SYN00749,2026-04-11,653.56,food,dinner out,upi
+SYN00750,2026-04-13,821.76,shopping,accessories,upi
+SYN00751,2026-04-14,498.65,food,dinner out,upi
+SYN00752,2026-04-15,411.98,food,dinner out,net banking
+SYN00753,2026-04-16,559.75,groceries,supermarket,cash
+SYN00754,2026-04-16,588.09,shopping,accessories,upi
+SYN00755,2026-04-17,139.8,travelling,metro,upi
+SYN00756,2026-04-17,223.44,food,coffee,upi
+SYN00757,2026-04-19,154.17,travelling,fuel,cash
+SYN00758,2026-04-20,492.17,food,lunch,cash
+SYN00759,2026-04-21,422.33,groceries,supermarket,upi
+SYN00760,2026-04-21,239.23,food,lunch,upi
+SYN00761,2026-04-23,626.37,groceries,vegetables,upi
+SYN00762,2026-04-23,525.89,shopping,home items,cash
+SYN00763,2026-04-23,91.85,food,coffee,cash
+SYN00764,2026-04-25,801.79,food,dosa,upi
+SYN00765,2026-04-26,1315.09,shopping,home items,card
+SYN00766,2026-04-29,1171.5,groceries,vegetables,upi
+SYN00767,2026-04-29,386.41,entertainment,streaming,card
+SYN00768,2026-04-30,872.33,groceries,milk and eggs,cash
+SYN00769,2026-04-30,732.35,groceries,vegetables,upi
+SYN00770,2026-05-01,9000.0,rent,monthly rent,upi
+SYN00771,2026-05-01,791.58,health,medicine,card
+SYN00772,2026-05-01,144.61,travelling,cab,upi
+SYN00773,2026-05-01,1050.96,bills,electricity,cash
+SYN00774,2026-05-02,192.64,food,dinner out,upi
+SYN00775,2026-05-02,1184.17,shopping,accessories,cash
+SYN00776,2026-05-03,314.07,food,coffee,upi
+SYN00777,2026-05-03,1139.61,groceries,vegetables,upi
+SYN00778,2026-05-04,288.96,travelling,bus ticket,upi
+SYN00779,2026-05-05,588.03,groceries,milk and eggs,upi
+SYN00780,2026-05-05,444.16,food,dinner out,upi
+SYN00781,2026-05-06,213.13,food,coffee,card
+SYN00782,2026-05-07,306.31,food,lunch,upi
+SYN00783,2026-05-07,559.17,entertainment,movie,upi
+SYN00784,2026-05-07,2473.99,shopping,accessories,upi
+SYN00785,2026-05-08,142.09,travelling,metro,upi
+SYN00786,2026-05-09,141.54,food,coffee,cash
+SYN00787,2026-05-09,1258.31,bills,electricity,cash
+SYN00788,2026-05-10,737.09,health,medicine,upi
+SYN00789,2026-05-10,2063.07,shopping,accessories,card
+SYN00790,2026-05-12,139.78,food,dinner out,card
+SYN00791,2026-05-16,1705.51,shopping,home items,net banking
+SYN00792,2026-05-16,364.14,food,dinner out,upi
+SYN00793,2026-05-17,1024.09,groceries,vegetables,upi
+SYN00794,2026-05-18,504.95,groceries,milk and eggs,upi
+SYN00795,2026-05-19,1891.52,shopping,clothes,cash
+SYN00796,2026-05-19,176.55,food,lunch,card
+SYN00797,2026-05-19,1480.07,shopping,accessories,upi
+SYN00798,2026-05-20,419.65,travelling,bus ticket,upi
+SYN00799,2026-05-20,1546.09,shopping,home items,card
+SYN00800,2026-05-23,451.6,travelling,metro,cash
+SYN00801,2026-05-25,1175.98,groceries,milk and eggs,upi
+SYN00802,2026-05-25,189.37,food,lunch,card
+SYN00803,2026-05-25,1121.97,food,dinner out,upi
+SYN00804,2026-05-26,3273.42,shopping,home items,upi
+SYN00805,2026-05-26,201.96,food,dinner out,upi
+SYN00806,2026-05-27,319.92,entertainment,movie,cash
+SYN00807,2026-05-28,513.31,groceries,supermarket,net banking
+SYN00808,2026-05-29,126.16,travelling,metro,upi
+SYN00809,2026-05-29,937.42,health,medicine,upi
+SYN00810,2026-05-29,292.12,food,dinner out,upi
+SYN00811,2026-05-29,136.01,food,coffee,upi
+SYN00812,2026-06-01,1129.81,groceries,vegetables,upi
+SYN00813,2026-06-01,9000.0,rent,monthly rent,upi
+SYN00814,2026-06-02,326.82,food,lunch,upi
+SYN00815,2026-06-02,1503.86,education,books,upi
+SYN00816,2026-06-02,863.77,groceries,vegetables,upi
+SYN00817,2026-06-07,150.87,food,lunch,cash
+SYN00818,2026-06-08,121.02,food,dosa,upi
+SYN00819,2026-06-11,643.59,shopping,home items,card
+SYN00820,2026-06-12,178.11,travelling,fuel,cash
+SYN00821,2026-06-15,898.63,shopping,accessories,card
+SYN00822,2026-06-15,305.34,food,dinner out,upi
+SYN00823,2026-06-17,289.22,food,lunch,upi
+SYN00824,2026-06-18,194.29,travelling,metro,card
+SYN00825,2026-06-20,409.71,food,dinner out,upi
+SYN00826,2026-06-21,770.27,travelling,bus ticket,upi
+SYN00827,2026-06-21,707.32,health,clinic visit,upi
+SYN00828,2026-06-21,183.27,food,dosa,upi
+SYN00829,2026-06-22,335.21,food,lunch,upi
+SYN00830,2026-06-23,105.75,travelling,metro,card
+SYN00831,2026-06-24,1187.33,bills,mobile recharge,upi
+SYN00832,2026-06-25,138.54,food,dosa,upi
+SYN00833,2026-06-25,280.54,food,coffee,cash
+SYN00834,2026-06-27,774.56,shopping,accessories,upi
+SYN00835,2026-06-27,553.07,entertainment,games,card
+SYN00836,2026-06-28,399.42,food,dinner out,upi
+SYN00837,2026-06-29,178.26,food,lunch,upi
+SYN00838,2026-06-29,215.03,travelling,cab,cash
+SYN00839,2026-06-29,530.29,travelling,cab,upi
+SYN00840,2026-06-30,241.65,food,lunch,upi
+SYN00841,2026-07-01,9000.0,rent,monthly rent,cash
+SYN00842,2026-07-03,2233.2,shopping,clothes,card
+SYN00843,2026-07-03,94.5,food,dosa,card
+SYN00844,2026-07-04,85.8,food,dinner out,upi
+SYN00845,2026-07-06,1028.83,groceries,supermarket,upi
+SYN00846,2026-07-07,170.15,food,coffee,card
+SYN00847,2026-07-07,201.12,food,dinner out,upi
+SYN00848,2026-07-08,238.1,travelling,metro,upi
+SYN00849,2026-07-08,336.01,food,coffee,cash
+SYN00850,2026-07-11,5169.74,groceries,supermarket,upi
+SYN00851,2026-07-12,1206.95,health,medicine,upi
+SYN00852,2026-07-13,1165.75,bills,mobile recharge,upi
+SYN00853,2026-07-13,148.8,travelling,bus ticket,upi
+SYN00854,2026-07-14,264.03,food,lunch,card
+SYN00855,2026-07-14,176.26,food,coffee,cash
+SYN00856,2026-07-16,110.37,food,dosa,upi
+SYN00857,2026-07-17,1027.58,bills,mobile recharge,upi
+SYN00858,2026-07-17,388.39,food,dinner out,upi
+SYN00859,2026-07-18,242.16,food,dinner out,upi
+SYN00860,2026-07-19,208.51,travelling,bus ticket,upi
+SYN00861,2026-07-19,143.66,food,lunch,cash
+SYN00862,2026-07-21,1875.55,shopping,clothes,upi
+SYN00863,2026-07-22,655.72,groceries,milk and eggs,upi
+SYN00864,2026-07-22,322.66,food,coffee,net banking
+SYN00865,2026-07-23,1291.33,bills,internet,upi
+SYN00866,2026-07-24,39.81,travelling,bus ticket,cash
+SYN00867,2026-07-25,109.35,travelling,metro,upi
+SYN00868,2026-07-26,79.63,food,coffee,upi
+SYN00869,2026-07-27,286.72,food,dosa,cash
+SYN00870,2026-07-27,129.8,food,lunch,upi
+SYN00871,2026-07-29,240.8,entertainment,movie,upi
+SYN00872,2026-08-01,9000.0,rent,monthly rent,upi
+SYN00873,2026-08-01,181.79,food,dinner out,card
+SYN00874,2026-08-02,927.32,bills,internet,card
+SYN00875,2026-08-06,3461.66,shopping,accessories,upi
+SYN00876,2026-08-06,243.53,food,lunch,card
+SYN00877,2026-08-11,148.38,travelling,fuel,card
+SYN00878,2026-08-13,454.46,groceries,milk and eggs,upi
+SYN00879,2026-08-14,484.71,groceries,milk and eggs,upi
+SYN00880,2026-08-17,1136.17,bills,internet,upi
+SYN00881,2026-08-18,1168.69,groceries,milk and eggs,upi
+SYN00882,2026-08-21,3088.72,shopping,accessories,upi
+SYN00883,2026-08-24,3058.89,groceries,supermarket,upi
+SYN00884,2026-08-26,206.01,food,dinner out,upi
+SYN00885,2026-08-28,1312.54,shopping,home items,upi
+SYN00886,2026-08-29,202.57,travelling,cab,card
+SYN00887,2026-08-31,719.28,shopping,accessories,upi
+SYN00888,2026-09-01,276.26,travelling,fuel,net banking
+SYN00889,2026-09-01,9000.0,rent,monthly rent,cash
+SYN00890,2026-09-01,509.59,shopping,accessories,card
+SYN00891,2026-09-03,609.6,shopping,home items,net banking
+SYN00892,2026-09-03,214.09,travelling,bus ticket,cash
+SYN00893,2026-09-03,252.2,food,coffee,upi
+SYN00894,2026-09-06,1197.52,groceries,supermarket,card
+SYN00895,2026-09-07,571.39,groceries,milk and eggs,upi
+SYN00896,2026-09-08,999.43,groceries,vegetables,card
+SYN00897,2026-09-08,161.4,food,coffee,upi
+SYN00898,2026-09-11,219.88,food,dinner out,upi
+SYN00899,2026-09-13,127.67,food,coffee,upi
+SYN00900,2026-09-13,1842.82,groceries,vegetables,net banking
+SYN00901,2026-09-16,804.95,entertainment,games,upi
+SYN00902,2026-09-16,389.01,travelling,fuel,upi
+SYN00903,2026-09-20,530.85,bills,mobile recharge,upi
+SYN00904,2026-09-21,1244.53,shopping,home items,upi
+SYN00905,2026-09-22,1966.41,education,books,cash
+SYN00906,2026-09-25,1012.43,groceries,vegetables,card
+SYN00907,2026-09-27,134.39,food,coffee,upi
+SYN00908,2026-09-28,278.02,food,dosa,upi
+SYN00909,2026-09-28,2230.58,shopping,clothes,upi
+SYN00910,2026-09-29,1077.56,shopping,accessories,upi
+SYN00911,2026-09-30,546.39,entertainment,games,cash
+SYN00912,2026-10-01,2206.38,shopping,clothes,card
+SYN00913,2026-10-01,9000.0,rent,monthly rent,upi
+SYN00914,2026-10-02,351.47,entertainment,movie,card
+SYN00915,2026-10-03,1109.87,education,online course,upi
+SYN00916,2026-10-04,347.14,food,dosa,card
+SYN00917,2026-10-05,1020.27,bills,electricity,upi
+SYN00918,2026-10-06,755.61,food,lunch,card
+SYN00919,2026-10-07,159.69,food,coffee,upi
+SYN00920,2026-10-07,3539.41,shopping,accessories,cash
+SYN00921,2026-10-08,176.9,food,lunch,upi
+SYN00922,2026-10-08,504.68,groceries,vegetables,upi
+SYN00923,2026-10-09,183.8,travelling,fuel,upi
+SYN00924,2026-10-09,769.83,food,dinner out,upi
+SYN00925,2026-10-10,283.54,travelling,cab,upi
+SYN00926,2026-10-10,300.97,entertainment,movie,card
+SYN00927,2026-10-11,177.57,travelling,metro,card
+SYN00928,2026-10-14,493.88,food,coffee,upi
+SYN00929,2026-10-14,674.42,groceries,supermarket,card
+SYN00930,2026-10-16,190.23,food,coffee,card
+SYN00931,2026-10-17,495.85,food,dinner out,upi
+SYN00932,2026-10-18,713.4,groceries,vegetables,upi
+SYN00933,2026-10-19,408.81,food,lunch,upi
+SYN00934,2026-10-20,476.25,food,dinner out,upi
+SYN00935,2026-10-20,334.49,food,coffee,cash
+SYN00936,2026-10-20,227.74,travelling,cab,cash
+SYN00937,2026-10-20,1678.39,shopping,home items,card
+SYN00938,2026-10-22,285.75,food,dinner out,upi
+SYN00939,2026-10-22,259.27,food,lunch,card
+SYN00940,2026-10-23,1155.55,food,lunch,card
+SYN00941,2026-10-24,210.26,travelling,metro,upi
+SYN00942,2026-10-25,511.16,food,dinner out,cash
+SYN00943,2026-10-31,515.86,groceries,supermarket,upi
+SYN00944,2026-10-31,772.83,groceries,vegetables,upi
+SYN00945,2026-11-01,9000.0,rent,monthly rent,upi
+SYN00946,2026-11-01,412.09,travelling,metro,upi
+SYN00947,2026-11-02,406.49,food,lunch,cash
+SYN00948,2026-11-03,1036.42,shopping,home items,upi
+SYN00949,2026-11-03,2572.53,shopping,accessories,upi
+SYN00950,2026-11-03,3076.38,shopping,home items,upi
+SYN00951,2026-11-05,181.89,travelling,cab,upi
+SYN00952,2026-11-07,1328.32,groceries,milk and eggs,upi
+SYN00953,2026-11-07,792.99,food,coffee,upi
+SYN00954,2026-11-08,928.46,bills,mobile recharge,card
+SYN00955,2026-11-10,683.43,food,dinner out,upi
+SYN00956,2026-11-13,1986.34,shopping,accessories,cash
+SYN00957,2026-11-14,410.51,food,lunch,upi
+SYN00958,2026-11-14,219.19,food,coffee,card
+SYN00959,2026-11-14,278.3,food,coffee,cash
+SYN00960,2026-11-15,78.03,travelling,bus ticket,upi
+SYN00961,2026-11-15,774.25,groceries,supermarket,upi
+SYN00962,2026-11-15,1194.97,bills,mobile recharge,cash
+SYN00963,2026-11-16,204.35,food,dosa,upi
+SYN00964,2026-11-17,1802.06,shopping,clothes,card
+SYN00965,2026-11-18,154.06,travelling,bus ticket,upi
+SYN00966,2026-11-18,97.38,travelling,cab,upi
+SYN00967,2026-11-18,2560.5,shopping,accessories,upi
+SYN00968,2026-11-22,303.96,health,medicine,cash
+SYN00969,2026-11-22,317.54,food,coffee,upi
+SYN00970,2026-11-23,651.95,health,clinic visit,cash
+SYN00971,2026-11-24,447.92,food,dinner out,card
+SYN00972,2026-11-24,464.94,food,dinner out,upi
+SYN00973,2026-11-25,2490.84,shopping,accessories,upi
+SYN00974,2026-11-25,233.35,food,dinner out,upi
+SYN00975,2026-11-25,433.15,food,lunch,upi
+SYN00976,2026-11-26,306.17,travelling,fuel,card
+SYN00977,2026-11-27,690.16,food,dinner out,upi
+SYN00978,2026-11-28,826.53,groceries,vegetables,upi
+SYN00979,2026-11-29,154.25,travelling,bus ticket,card
+SYN00980,2026-11-29,1111.5,travelling,cab,card
+SYN00981,2026-12-01,9000.0,rent,monthly rent,upi
+SYN00982,2026-12-01,227.53,travelling,bus ticket,card
+SYN00983,2026-12-02,603.78,bills,mobile recharge,upi
+SYN00984,2026-12-06,343.87,groceries,supermarket,card
+SYN00985,2026-12-07,268.39,travelling,bus ticket,upi
+SYN00986,2026-12-07,359.91,food,coffee,upi
+SYN00987,2026-12-07,1306.37,groceries,milk and eggs,upi
+SYN00988,2026-12-10,197.33,food,dinner out,card
+SYN00989,2026-12-11,331.0,food,dosa,card
+SYN00990,2026-12-14,307.98,food,dinner out,upi
+SYN00991,2026-12-17,967.47,shopping,home items,cash
+SYN00992,2026-12-19,581.75,travelling,metro,cash
+SYN00993,2026-12-20,316.31,groceries,supermarket,upi
+SYN00994,2026-12-20,310.1,food,lunch,card
+SYN00995,2026-12-23,613.63,food,dinner out,upi
+SYN00996,2026-12-24,600.38,food,dosa,net banking
+SYN00997,2026-12-25,674.01,groceries,milk and eggs,upi
+SYN00998,2026-12-25,1461.51,groceries,supermarket,upi
+SYN00999,2026-12-26,766.76,entertainment,streaming,upi
+SYN01000,2026-12-28,264.9,travelling,metro,upi
